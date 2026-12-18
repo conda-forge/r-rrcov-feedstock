@@ -3,7 +3,7 @@
 
 package:
   name: r-rrcov
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0b2f5a047903db0ace8f260d97e5aba56790619524883c0782c4aeb1eacd70f5
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
